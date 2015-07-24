@@ -17,6 +17,8 @@ For example:
 
 `logController` would be responsible of subscribing to events from and sending commands to the directive. There is an object serviced through dependency injection named `websocketLogConstants` that contains the names of the events and commands.
 
+TODO:
+
 ## Messaging
 ### Commands
 ### Events
