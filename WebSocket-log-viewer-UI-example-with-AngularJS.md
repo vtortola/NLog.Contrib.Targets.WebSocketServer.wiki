@@ -1,6 +1,6 @@
 ![AngularJS Log viewer](http://vtortola.github.io/NLog.Contrib.Targets.WebSocketServer/screenshot.png)
 
-This is a practical example of a websocket log viewer using AngularJS. 
+`ng-websocket-log-viewer` is a practical example of a websocket log viewer using AngularJS. 
  * [Source code](//github.com/vtortola/NLog.Contrib.Targets.WebSocketServer/tree/master/ng-websocket-log-viewer).
  * [Working example](//github.com/vtortola/NLog.Contrib.Targets.WebSocketServer/tree/master/example). 
 
